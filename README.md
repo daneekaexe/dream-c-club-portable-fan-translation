@@ -13,6 +13,10 @@ There is no public patch or release date yet.
 ## Translation notes
 The translation follows an old-school anime fansub style, preserving character-specific expressions, nicknames and honorifics where they carry meaning, while keeping the English natural and faithful to the original Japanese.
 
+## Screenshots
+
+![Main menu](Screenshots/)
+
 ## Credits
 
 Special thanks to 쿨탐중, the creator of the Korean Dream C Club translation on the [ANIS Korean Patch Community](https://krmod.anis.co.kr/), for generously sharing technical information about the game's archive and script formats.
