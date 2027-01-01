@@ -15,7 +15,12 @@ The translation follows an old-school anime fansub style, preserving character-s
 
 ## Screenshots
 
-![Main menu](Screenshots/)
+![Main menu](Screenshots/Main_Menu.png)
+![Activities](Screenshots/Active.png)
+![Dream Clock](Screenshots/Dream_Clock.png)
+![Hotel Bar](Screenshots/Ingame_purchase.png)
+![Hostess Selection](Screenshots/Recepcion_selected.png)
+[Full Gallery](Screenshots/)
 
 ## Credits
 
